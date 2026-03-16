@@ -1,0 +1,1 @@
+# deflate-py\n\nZero-dependency Python CLI.\n\n```bash\npython3 deflate.py\n```\n
